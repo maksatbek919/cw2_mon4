@@ -1,0 +1,199 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} AUREUM Motors{% endblock %} AUREUM Motors — Премиальный автосалон в Оше</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% include 'includes/header.html' %}
+
+    {% block content %}
+    {% endblock %}
+
+    {% include 'includes/footer.html' %}
+
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
+
+    <!-- HEADER -->
+    <header class="header" id="top">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__mark">◆</span>
+                <span class="logo__text">AUREUM<span>MOTORS</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#models" class="nav__link">Модели</a>
+                <a href="catalog.html" class="nav__link">Каталог</a>
+                <a href="#about" class="nav__link">О салоне</a>
+                <a href="catalog.html#order" class="nav__link nav__link--btn">Оставить заявку</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__bg"></div>
+            <div class="container hero__inner">
+                <div class="hero__content" data-reveal>
+                    <span class="badge">★ Официальный дилер премиум-класса</span>
+                    <h1 class="hero__title">Найди свой<br><span>идеальный</span> автомобиль</h1>
+                    <p class="hero__text">Более 200 проверенных автомобилей в наличии. Тест-драйв, trade-in и кредит за один визит. Гарантия на каждую машину.</p>
+                    <div class="hero__actions">
+                        <a href="catalog.html" class="btn btn--primary">Смотреть каталог</a>
+                        <a href="catalog.html#order" class="btn btn--ghost">Записаться на тест-драйв</a>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="stat"><b>15</b><span>лет на рынке</span></div>
+                        <div class="stat"><b>200+</b><span>авто в наличии</span></div>
+                        <div class="stat"><b>4 800</b><span>довольных клиентов</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODELS -->
+        <section class="section" id="models">
+            <div class="container">
+                <div class="section__head" data-reveal>
+                    <span class="section__label">Витрина</span>
+                    <h2 class="section__title">Популярные модели</h2>
+                    <p class="section__sub">Подобрали автомобили, которые выбирают чаще всего</p>
+                </div>
+
+                <div class="cards">
+                    <article class="card" data-reveal>
+                        <div class="card__media">
+                            <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80" alt="Mercedes-Benz">
+                            <span class="card__tag">В наличии</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__top">
+                                <h3 class="card__title">Mercedes-Benz GLE</h3>
+                                <span class="card__price">$72 900</span>
+                            </div>
+                            <ul class="card__specs"><li>2024</li><li>3.0 / 367 л.с.</li><li>4MATIC</li></ul>
+                            <a href="catalog.html#order" class="btn btn--block">Узнать подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-reveal>
+                        <div class="card__media">
+                            <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80" alt="BMW">
+                            <span class="card__tag">Хит</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__top">
+                                <h3 class="card__title">BMW X6 M</h3>
+                                <span class="card__price">$98 500</span>
+                            </div>
+                            <ul class="card__specs"><li>2024</li><li>4.4 / 530 л.с.</li><li>xDrive</li></ul>
+                            <a href="catalog.html#order" class="btn btn--block">Узнать подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="card" data-reveal>
+                        <div class="card__media">
+                            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" alt="Porsche">
+                            <span class="card__tag">Новинка</span>
+                        </div>
+                        <div class="card__body">
+                            <div class="card__top">
+                                <h3 class="card__title">Porsche Taycan</h3>
+                                <span class="card__price">$115 000</span>
+                            </div>
+                            <ul class="card__specs"><li>2025</li><li>Electric / 625 л.с.</li><li>AWD</li></ul>
+                            <a href="catalog.html#order" class="btn btn--block">Узнать подробнее</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section section--alt" id="about">
+            <div class="container about">
+                <div class="about__media" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80" alt="Шоурум AUREUM Motors">
+                </div>
+                <div class="about__content" data-reveal>
+                    <span class="section__label">Почему мы</span>
+                    <h2 class="section__title">Покупка авто без рисков и нервов</h2>
+                    <p class="section__sub">Каждый автомобиль проходит 120-точечную проверку. Вы получаете полную историю и юридическую чистоту сделки.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature__icon">✓</div>
+                            <div><h4>Проверенная история</h4><p>Полный отчёт по VIN и сервисной книжке</p></div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__icon">⚡</div>
+                            <div><h4>Кредит за 15 минут</h4><p>Одобрение от 6 банков-партнёров</p></div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__icon">↻</div>
+                            <div><h4>Trade-in</h4><p>Обмен вашего авто по честной цене</p></div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__icon">★</div>
+                            <div><h4>Гарантия</h4><p>До 2 лет на двигатель и КПП</p></div>
+                        </div>
+                    </div>
+                    <a href="catalog.html" class="btn btn--primary">Перейти в каталог</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <div class="container cta__inner" data-reveal>
+                <h2>Готовы выбрать автомобиль мечты?</h2>
+                <p>Оставьте заявку — менеджер подберёт варианты под ваш бюджет за 30 минут.</p>
+                <a href="catalog.html#order" class="btn btn--primary btn--lg">Оставить заявку</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <a href="{% url 'home' %}" class="logo">
+                    <span class="logo__mark">◆</span>
+                    <span class="logo__text"{{ company.title }}>AUREUM<span>MOTORS</span></span>
+                </a>
+                <p class="footer__desc">{{ company.description }}</p> Премиальный автосалон с 2009 года. Эксклюзивные автомобили, прозрачные сделки, сервис мирового уровня.</p>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__title">Навигация</h4>
+                <a href="{% url 'home' %}#models">Модели</a>
+                <a href="{% url 'catalog' %}">Каталог</a>
+                <a href="catalog.html#order">Заявка</a>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__title">Контакты</h4>
+                <a href="tel:{{ company.phone }}">{{ company.phone }}"tel:+996700112233">+996 (700) 11-22-33</a>
+                <a href="mailto:{{ company.email }}">{{ company.email }}"mailto:sales@aureum.motors">sales@aureum.motors</a>
+                <p>г. Ош, Мырзаматов 30</p>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <span>© 2026 {{ company.title }} AUREUM Motors. Все права защищены.</span>
+            <span>Сделано с заботой о деталях</span>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
